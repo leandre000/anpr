@@ -9,6 +9,8 @@ from align import align_plate
 from ocr import extract_text
 from validate import validate_plate
 
+import utils.transport
+import utils.session
 def main():
     # Setup directories relative to this script
     BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
